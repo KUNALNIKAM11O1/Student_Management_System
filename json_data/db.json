@@ -1,0 +1,40 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Ajay Verma",
+      "email": "ajay@gmail.com",
+      "course": "HTML",
+      "fees": 45000,
+      "status": "Active",
+      "joiningDate": "2025-01-10"
+    },
+    {
+      "id": 2,
+      "name": "Raj Thakur",
+      "email": "raj@gmail.com",
+      "course": "Javascript",
+      "fees": 40000,
+      "status": "Active",
+      "joiningDate": "2025-01-15"
+    },
+    {
+      "name": "Viraj Parab",
+      "email": "parab@gmail.com",
+      "course": "CSS",
+      "fees": "50000",
+      "status": "Active",
+      "joiningDate": "2026-01-23",
+      "id": 3
+    },
+    {
+      "name": "Dipak joshi",
+      "email": "dipak@gmail.com",
+      "course": "HTML",
+      "fees": "0.1",
+      "status": "Active",
+      "joiningDate": "2026-01-25",
+      "id": 4
+    }
+  ]
+}
